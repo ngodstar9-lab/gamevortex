@@ -1,10 +1,10 @@
-const CACHE_NAME = "gamevortex-shell-v9";
+const CACHE_NAME = "gamevortex-shell-v10-blue";
 const CORE_FILES = [
   "./",
   "./index.html",
-  "./style.css",
-  "./premium.css?v=20261112-2",
-  "./visual-refresh.css?v=20261112-2",
+  "./style.css?v=20261130-blue-1",
+  "./premium.css?v=20261130-blue-1",
+  "./visual-refresh.css?v=20261130-blue-1",
   "./script.js",
   "./catalog.js",
   "./public-features.js",
@@ -15,7 +15,7 @@ const CORE_FILES = [
   "./manifest.webmanifest",
   "./favicon.svg",
   "./admin.html",
-  "./admin.css",
+  "./admin.css?v=20261130-blue-1",
   "./admin.js",
   "./404.html"
 ];
