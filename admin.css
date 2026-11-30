@@ -40,3 +40,92 @@
 .settings-card #announcementForm .form-message{grid-column:1}
 @media(max-width:900px){.manager-tools{grid-template-columns:1fr 1fr}.manager-tools input{grid-column:1/-1}}
 @media(max-width:650px){.manager-tools{grid-template-columns:1fr}.manager-tools input{grid-column:auto}.catalog-tools>*{max-width:100%}.bulk-toolbar{gap:5px}.bulk-toolbar .admin-button{font-size:8px}.announcement-templates{align-items:flex-start}.announcement-templates button{flex:1}}
+
+/* BLUE ADMIN — match the public blue neon identity */
+.admin-body{
+  background:
+    radial-gradient(ellipse at 86% 2%,rgba(28,139,255,.2),transparent 36%),
+    radial-gradient(ellipse at 5% 65%,rgba(38,97,208,.12),transparent 34%),
+    linear-gradient(180deg,#07101e,#070d18);
+}
+.admin-body .topbar{
+  background:rgba(5,13,26,.9);
+  border-bottom-color:rgba(89,181,255,.2);
+  box-shadow:0 12px 45px rgba(0,0,0,.32);
+}
+.admin-body .brand-mark{
+  background:linear-gradient(145deg,#b4f2ff 0%,#45bdff 42%,#1767db 100%);
+  color:#03111e;
+  box-shadow:0 0 0 5px rgba(69,189,255,.09),0 8px 30px rgba(22,145,255,.37);
+}
+.admin-body .brand-name span{color:#71d9ff}
+.admin-body .admin-intro{
+  border-color:rgba(101,185,246,.2);
+  border-radius:16px;
+  background:linear-gradient(120deg,rgba(17,45,76,.75),rgba(8,19,35,.76));
+  box-shadow:0 20px 55px rgba(0,0,0,.25),inset 0 1px rgba(255,255,255,.06);
+}
+.admin-body .admin-intro h1 em{color:#75ddff}
+.admin-body .panel-kicker{color:#72d9ff}
+.admin-body .login-panel,
+.admin-body .editor-card,
+.admin-body .games-manager,
+.admin-body .settings-card,
+.admin-body .security-card,
+.admin-body .admin-pro{
+  border-color:rgba(105,184,239,.2);
+  background:linear-gradient(145deg,rgba(18,39,64,.98),rgba(7,17,31,.99));
+  box-shadow:0 20px 55px rgba(0,0,0,.3),inset 0 1px rgba(255,255,255,.045);
+}
+.admin-body .login-icon{
+  border-color:rgba(111,213,255,.62);
+  color:#f1fcff;
+  background:radial-gradient(circle,#236eb8,#102541 70%);
+  box-shadow:0 0 34px rgba(45,161,255,.22);
+}
+.admin-body .login-panel input,
+.admin-body .editor-card input:not([type=checkbox]),
+.admin-body .editor-card select,
+.admin-body .editor-card textarea,
+.admin-body .settings-card input:not([type=checkbox]),
+.admin-body .manager-tools input,
+.admin-body .manager-tools select,
+.admin-body .security-card input{
+  border-color:rgba(117,180,228,.23);
+  background:#08172a;
+}
+.admin-body .login-panel input:focus,
+.admin-body .editor-card input:focus,
+.admin-body .editor-card select:focus,
+.admin-body .editor-card textarea:focus,
+.admin-body .manager-tools input:focus,
+.admin-body .manager-tools select:focus,
+.admin-body .settings-card input:focus{
+  border-color:#68d7ff;
+  box-shadow:0 0 0 3px rgba(69,189,255,.12);
+}
+.admin-body .admin-button.primary{
+  color:#04111f;
+  border-color:#73dfff;
+  background:linear-gradient(110deg,#9cecff,#4cc7ff 42%,#347dff);
+  box-shadow:0 10px 28px rgba(32,149,255,.25),inset 0 1px rgba(255,255,255,.7);
+}
+.admin-body .admin-button.ghost:hover{border-color:#68d7ff}
+.admin-body .stat-tile{
+  border-color:rgba(105,184,239,.18);
+  background:linear-gradient(145deg,#132b47,#0a192d);
+}
+.admin-body .stat-tile strong{color:#83e5ff}
+.admin-body .connection-strip{
+  border-color:rgba(105,184,239,.2);
+  background:rgba(10,30,51,.7);
+}
+.admin-body .setup-notice{
+  border-color:rgba(105,184,239,.3);
+  background:#10233a;
+}
+.admin-body .setup-notice a,
+.admin-body .setup-notice code{color:#88e6ff}
+.admin-body .table-wrap{border-color:rgba(105,184,239,.18)}
+.admin-body th{background:#173655}
+.admin-body td{border-color:rgba(105,184,239,.12)}
